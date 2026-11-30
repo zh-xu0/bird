@@ -3,8 +3,8 @@
 **BIRD — Bird Image Recognition Detector**  
 Copyright (C) 2026 Zachary Xu and Jonathan Reppert.
 
-The original source code in this repository is free software under the
-**GNU General Public License v3.0 or later** (see [LICENSE](LICENSE)). Third-party
+The original source code in this repository is released under the
+**MIT License** (see [LICENSE](LICENSE)). Third-party
 software, pretrained model weights, and image data remain under their own
 terms, summarized below.
 
@@ -36,7 +36,7 @@ first use and are **not redistributed** in this repository.
   (2011), pp. 2825–2830. <https://scikit-learn.org>
 
 The trained pipeline in `results/models/best_model.joblib` is part of this
-project and is released under **GPL-3.0-or-later**.
+project and is released under the **MIT License**.
 
 ## Dataset
 
@@ -54,7 +54,7 @@ subset of 10 images per species.
 Accessed 2026-11-21.
 
 The images remain subject to **images.cv's terms of use** and the terms of
-their original sources. They are **not** covered by this project's GPL-3.0
+their original sources. They are **not** covered by this project's MIT
 license, and this repository does not grant any rights to redistribute them
 beyond what those terms allow. Dataset citations:
 
@@ -95,7 +95,7 @@ redistributed by this project.
   title  = {{BIRD} --- Bird Image Recognition Detector},
   year   = {2026},
   note   = {Five-class bird image classifier and CAPTCHA-style game.
-            GPL-3.0-or-later},
+            MIT License},
 }
 ```
 

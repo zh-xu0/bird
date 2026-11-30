@@ -4,7 +4,7 @@ A five-class bird image classifier and a reCAPTCHA-style game, built for the
 EGCI486 Image Processing final project.
 
 **Authors:** Zachary Xu and Jonathan Reppert  
-**License:** GNU General Public License v3.0 or later (see [LICENSE](LICENSE))
+**License:** MIT (see [LICENSE](LICENSE))
 
 The project has two parts:
 
@@ -280,13 +280,11 @@ clone. See [game/README.md](game/README.md) for the full-dataset options.
 
 Copyright (C) 2026 Zachary Xu and Jonathan Reppert.
 
-This project is free software: you can redistribute it and/or modify it under
-the terms of the GNU General Public License as published by the Free Software
-Foundation, either version 3 of the License, or (at your option) any later
-version. See [LICENSE](LICENSE) for the full text.
+This project is released under the MIT License. See [LICENSE](LICENSE) for the
+full text.
 
 The pretrained EfficientNet-B0 weights, PyTorch/torchvision, scikit-learn, and
 the images.cv dataset have their own terms. See
 [CREDITS.md](CREDITS.md) for citations, licenses, and attribution. Dataset
 images are sourced from images.cv and remain subject to their respective terms;
-they are not covered by this project's GPL license.
+they are not covered by this project's MIT license.
